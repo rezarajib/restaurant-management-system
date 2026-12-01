@@ -1,0 +1,50 @@
+{
+  "newsletter": {
+    "title": "Let’s stay in touch!",
+    "subtitle": "Have a question or planning a visit? Reach out for reservations, events, or any inquiries. We're always happy to help!",
+    "placeholder": "Enter your email...",
+    "buttonText": "Subscribe",
+    "successMessage": "Thanks for subscribing to Miro updates!"
+  },
+  "brand": {
+    "name": "Miro",
+    "description": "Miro coffee, bistrot & lounge bar is a wonderfull location in the earth of Lecce, near the most important monuments. Open since 7 am to 3 in the night. It's possibile have italian breakfast as international, lunch, appetizers, dinner, cocktails."
+  },
+  "columns": [
+    {
+      "heading": "Navigation",
+      "links": [
+        { "label": "Home", "to": "/" },
+        { "label": "About Us", "to": "/about" },
+        { "label": "Our Menu", "to": "/#menu" },
+        { "label": "Reservation", "to": "/reservation" },
+        { "label": "Contact", "to": "/contact" }
+      ]
+    },
+    {
+      "heading": "Menu",
+      "links": [
+        { "label": "Antipasti", "to": "/#menu" },
+        { "label": "Pizza", "to": "/#menu" },
+        { "label": "Pasta", "to": "/#menu" },
+        { "label": "Main Course", "to": "/#menu" },
+        { "label": "Salads", "to": "/#menu" }
+      ]
+    },
+    {
+      "heading": "Company",
+      "links": [
+        { "label": "Photos", "to": "/about" },
+        { "label": "Careers", "to": "/contact" },
+        { "label": "Contact Us", "to": "/contact" }
+      ]
+    }
+  ],
+  "copyright": "@2026 Miro Coffee Bistrot & Lounge Bar. All right reserved",
+  "socials": [
+    { "id": "linkedin", "label": "LinkedIn", "href": "https://linkedin.com" },
+    { "id": "twitter", "label": "Twitter", "href": "https://x.com" },
+    { "id": "facebook", "label": "Facebook", "href": "https://facebook.com" },
+    { "id": "instagram", "label": "Instagram", "href": "https://instagram.com" }
+  ]
+}

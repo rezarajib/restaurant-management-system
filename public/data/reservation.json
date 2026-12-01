@@ -1,0 +1,11 @@
+{
+  "title": "Book A Table",
+  "subtitle": "Miro Dining",
+  "submitLabel": "Confirm Reservation",
+  "guestOptions": [
+    { "value": "2", "label": "2 Guests" },
+    { "value": "4", "label": "4 Guests" },
+    { "value": "6", "label": "6 Guests" },
+    { "value": "8", "label": "8+ Guests" }
+  ]
+}

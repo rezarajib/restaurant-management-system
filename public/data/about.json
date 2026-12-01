@@ -1,0 +1,31 @@
+{
+  "story": {
+    "eyebrow": "Our Heritage & Menu",
+    "title": "Crafted with Tradition, Served with Passion.",
+    "description": "Founded with a love for authentic Italian kitchens, Miro brings handmade pasta, wood-fired specialties, and warm family hospitality straight to your table.",
+    "ctaLabel": "Book A Table"
+  },
+  "menuHighlights": [
+    {
+      "id": "truffle-tagliatelle",
+      "name": "Truffle Tagliatelle",
+      "category": "Handmade Pasta",
+      "price": "$24",
+      "description": "Fresh egg pasta tossed in black truffle cream and aged Parmigiano."
+    },
+    {
+      "id": "margherita-verace",
+      "name": "Margherita Verace",
+      "category": "Wood-Fired Pizza",
+      "price": "$19",
+      "description": "San Marzano tomatoes, fior di latte mozzarella, and fresh basil."
+    },
+    {
+      "id": "tiramisu-classico",
+      "name": "Tiramisù Classico",
+      "category": "Dolci",
+      "price": "$12",
+      "description": "Espresso-soaked savoiardi layered with whipped mascarpone."
+    }
+  ]
+}

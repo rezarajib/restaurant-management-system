@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "badge": "Authentic Italian Dining",
+    "titleLine1": "A Little Taste of",
+    "titleLine2": "Italy, A Lot of Love.",
+    "subtitle": "Experience the art of Italian dining with handcrafted dishes, timeless recipes, fresh ingredients, and flavors made to bring people together.",
+    "ctaLabel": "Explore Menu",
+    "ctaTo": "#menu"
+  },
+  "marqueeItems": [
+    "Freshly Prepared",
+    "Authentic Recipes",
+    "Made with Love"
+  ],
+  "whyChooseUs": {
+    "eyebrow": "Why Choose Us",
+    "titleLine1": "Authentic Italian Flavors",
+    "titleLine2": "you Can Feel in Every Bite.",
+    "ctaLabel": "Book A Table",
+    "stats": [
+      { "id": "ingredients", "label": "Fresh Ingredients Used", "value": "100%" },
+      { "id": "dishes", "label": "Signature Dishes", "value": "25+" },
+      { "id": "passion", "label": "Years of Culinary Passion", "value": "10+" }
+    ],
+    "pillars": [
+      {
+        "id": "recipes",
+        "icon": "book",
+        "title": "Authentic Recipes",
+        "description": "Traditional Italian recipes crafted with timeless flavors and techniques."
+      },
+      {
+        "id": "ingredients",
+        "icon": "leaf",
+        "title": "Fresh Ingredients",
+        "description": "Locally sourced and seasonal ingredients selected for exceptional quality."
+      },
+      {
+        "id": "chefs",
+        "icon": "chef",
+        "title": "Expert Chefs",
+        "description": "Passionate chefs bringing creativity and expertise to every plate."
+      },
+      {
+        "id": "hospitality",
+        "icon": "bell",
+        "title": "Warm Hospitality",
+        "description": "A welcoming atmosphere and thoughtful service that make every visit special."
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "eyebrow": "Find Your Food",
+  "title": "Explore Our Menu",
+  "subtitle": "Discover a delicious collection of Italian favorites, carefully prepared to make every bite unforgettable.",
+  "categories": [
+    "Antipasti",
+    "Pizza",
+    "Pasta",
+    "Main Course",
+    "Salads",
+    "Desserts",
+    "Beverages"
+  ],
+  "items": [
+    {
+      "id": "antipasti-bruschetta-1",
+      "category": "Antipasti",
+      "name": "Bruschetta",
+      "subtitle": "with brown suger",
+      "price": "$5.50",
+      "image": "/images/menu/bruschetta.png"
+    },
+    {
+      "id": "antipasti-calamari-1",
+      "category": "Antipasti",
+      "name": "Calamari",
+      "subtitle": "with brown suger",
+      "price": "$7.50",
+      "image": "/images/menu/calamari.png"
+    },
+    {
+      "id": "antipasti-parmesan-1",
+      "category": "Antipasti",
+      "name": "Parmesan",
+      "subtitle": "with brown suger",
+      "price": "$9.50",
+      "image": "/images/menu/parmesan.png"
+    },
+    {
+      "id": "antipasti-mushrooms-1",
+      "category": "Antipasti",
+      "name": "Mushrooms",
+      "subtitle": "with brown suger",
+      "price": "$3.50",
+      "image": "/images/menu/mushrooms.png"
+    },
+    {
+      "id": "antipasti-meatballs-1",
+      "category": "Antipasti",
+      "name": "Meatballs",
+      "subtitle": "with brown suger",
+      "price": "$4.50",
+      "image": "/images/menu/meatballs.png"
+    },
+    {
+      "id": "antipasti-bruschetta-2",
+      "category": "Antipasti",
+      "name": "Bruschetta",
+      "subtitle": "with brown suger",
+      "price": "$5.50",
+      "image": "/images/menu/bruschetta.png"
+    },
+    {
+      "id": "antipasti-calamari-2",
+      "category": "Antipasti",
+      "name": "Calamari",
+      "subtitle": "with brown suger",
+      "price": "$7.50",
+      "image": "/images/menu/calamari.png"
+    },
+    {
+      "id": "antipasti-parmesan-2",
+      "category": "Antipasti",
+      "name": "Parmesan",
+      "subtitle": "with brown suger",
+      "price": "$9.50",
+      "image": "/images/menu/parmesan.png"
+    },
+    {
+      "id": "antipasti-mushrooms-2",
+      "category": "Antipasti",
+      "name": "Mushrooms",
+      "subtitle": "with brown suger",
+      "price": "$3.50",
+      "image": "/images/menu/mushrooms.png"
+    },
+    {
+      "id": "antipasti-meatballs-2",
+      "category": "Antipasti",
+      "name": "Meatballs",
+      "subtitle": "with brown suger",
+      "price": "$4.50",
+      "image": "/images/menu/meatballs.png"
+    }
+  ]
+}

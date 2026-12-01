@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Testimonials",
+  "title": "What Our Guests Say",
+  "subtitle": "Real stories and experiences from guests who keep coming back for more.",
+  "items": [
+    {
+      "id": "olivia",
+      "avatarKey": "olivia",
+      "name": "Olivia Brown",
+      "role": "-Regular Guest",
+      "rating": "4.7",
+      "quote": "“The homemade pasta and warm hospitality made our evening unforgettable. Easily our favorite Italian spot in town.”"
+    },
+    {
+      "id": "sophia",
+      "avatarKey": "sophia",
+      "name": "Sophia Martin",
+      "role": "-Regular Guest",
+      "rating": "4.7",
+      "quote": "“Absolutely loved the food and atmosphere. Every dish tasted fresh, authentic, and thoughtfully prepared.”"
+    },
+    {
+      "id": "james",
+      "avatarKey": "james",
+      "name": "James Wilson",
+      "role": "-Regular Guest",
+      "rating": "4.7",
+      "quote": "“From the antipasto platter to dessert, every flavor was spot on. Great service and a cozy setting for family dinners.”"
+    }
+  ]
+}

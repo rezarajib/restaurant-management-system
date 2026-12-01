@@ -1,0 +1,38 @@
+{
+  "eyebrow": "Got Questions?",
+  "title": "Everything You Need to Know",
+  "subtitle": "Find helpful answers about our menu, reservations, dining experience, and everything in between.",
+  "allowMultiple": false,
+  "items": [
+    {
+      "id": "reservation-needed",
+      "question": "Do I need to make a reservation before visiting?",
+      "answer": "Walk-ins are always welcome based on availability, but we recommend reserving a table in advance—especially during evenings and weekends—to guarantee your preferred seating."
+    },
+    {
+      "id": "vegetarian-vegan-options",
+      "question": "Do you offer vegetarian and vegan options?",
+      "answer": "Yes! Our menu features plenty of fresh vegetarian dishes along with thoughtfully prepared vegan antipasti, pasta, and pizza options made with seasonal ingredients."
+    },
+    {
+      "id": "customize-order",
+      "question": "Can I customize my food order?",
+      "answer": "We are happy to accommodate reasonable dietary adjustments or ingredient swaps whenever possible. Please let your server know about any allergies or preferences before ordering."
+    },
+    {
+      "id": "takeaway-online-ordering",
+      "question": "Do you offer takeaway and online ordering?",
+      "answer": "Yes, selected signature dishes and platters are available for takeaway. You can place a pickup request or reach out to our team directly for ordering details."
+    },
+    {
+      "id": "birthday-private-events",
+      "question": "Do you accommodate birthday parties and private events?",
+      "answer": "We love hosting celebrations, family gatherings, and private dining events. Contact us in advance so we can curate a seating arrangement and menu tailored to your group."
+    },
+    {
+      "id": "opening-hours",
+      "question": "What are your restaurant opening hours?",
+      "answer": "We are open daily for lunch and dinner from 12:00 PM to 11:00 PM, with extended weekend hours so you can enjoy unhurried Italian dining."
+    }
+  ]
+}
