@@ -18,7 +18,7 @@ const VARIANTS = {
   },
 };
 
-export default function Button({
+export function Button({
   children,
   variant = "dark",
   withArrow = true,
@@ -62,3 +62,5 @@ export default function Button({
     </motion.button>
   );
 }
+
+export default Button;
